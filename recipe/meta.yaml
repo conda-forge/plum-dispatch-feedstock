@@ -1,5 +1,5 @@
 {% set name = "plum-dispatch" %}
-{% set version = "2.10.1" %}
+{% set version = "2.11.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/plum_dispatch-{{ version }}.tar.gz
-  sha256: 93aa1ec5c4683c0777b9d7d1ccc0b31e0e82f38399116345b4ed8d0fb67cc66e
+  sha256: 51346b6473a64aeb7a0a94566523ec1118e5a379e195c546f63e0b87f11a1431
 
 build:
   number: 0
